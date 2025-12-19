@@ -24,4 +24,4 @@ This project analyzes a public **Students Performance in Exams** dataset and pre
 
 - Students who completed the test preparation course tend to have higher average scores.
 - Reading and writing scores are highly correlated, indicating similar performance in these subjects.
-- The model achieves an R² of approximately R2: 0.99 with an MAE of about MAE: 0.53 score points.
+- The model achieves an R² of approximately '0.99' with an MAE of about '0.53' score points.
